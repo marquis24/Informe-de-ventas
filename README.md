@@ -20,18 +20,11 @@ Trabaje en **Power Query** para mejorar la calidad del dataset:
 - **Total Ventas por Año,Trimestre,Mes y Día** (Grafico de líneas).
 - **Top productos más vendidos** (Grafico de columnas).
 
-
----
-
-## 📂 Estructura del repositorio
-
-📂 informe-ventas-online-retail
-├─ 📂 images
-│ ├─ dashboard_general.png
-│ ├─ ventas_por_categoria.png
-│ ├─ datos_limpios.png
-├─ 📄 informe_de_ventas.pbix
-├─ 📄 README.md
+## 💡 Tecnologías utilizadas
+- **Microsoft Power BI** – Visualización y modelado de datos.
+- **Microsoft Excel** – Fuente de datos original.
+- **Power Query** – Limpieza y transformación de datos.
+- **DAX** – Creación de medidas y KPIs.
 
 ## 📷 Vista del dashboard
 
